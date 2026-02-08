@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService", "NotificationService\NotificationService.csproj", "{BEE47959-03A1-4C0F-AE64-C1FD501D6CA4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEE47959-03A1-4C0F-AE64-C1FD501D6CA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEE47959-03A1-4C0F-AE64-C1FD501D6CA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEE47959-03A1-4C0F-AE64-C1FD501D6CA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEE47959-03A1-4C0F-AE64-C1FD501D6CA4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FD9DEA2A-0124-425D-9D0D-707E685AC8AC}
+	EndGlobalSection
+EndGlobal
